@@ -1,0 +1,21 @@
+{
+  "name": "bigfoot-audit-form",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lead generation audit form for Bigfoot Technologies — captures hospitality venue info and exports to Excel.",
+  "workspaces": [
+    "packages/client",
+    "packages/server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace packages/server & npm run dev --workspace packages/client",
+    "dev:client": "npm run dev --workspace packages/client",
+    "dev:server": "npm run dev --workspace packages/server",
+    "build": "npm run build --workspace packages/client && npm run build --workspace packages/server",
+    "start": "npm run start --workspace packages/server",
+    "typecheck": "npm run typecheck --workspace packages/client && npm run typecheck --workspace packages/server"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

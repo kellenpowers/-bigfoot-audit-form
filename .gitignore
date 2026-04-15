@@ -1,0 +1,16 @@
+node_modules
+dist
+build
+.DS_Store
+*.log
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+
+# Never commit compiled JS alongside TS sources in the client
+packages/client/src/**/*.js
+packages/client/src/**/*.js.map
+
+# Generated lead data — don't commit captured customer info
+packages/server/data/*.xlsx
